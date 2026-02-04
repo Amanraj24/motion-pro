@@ -20,7 +20,7 @@
     "jose": "^6.1.0",
     "lucide-react": "^0.542.0",
     "mysql2": "^3.14.3",
-    "next": "15.5.2",
+    "next": "15.5.9",
     "next-auth": "^4.24.11",
     "nodemailer": "^6.10.1",
     "postgres": "^3.4.7",
